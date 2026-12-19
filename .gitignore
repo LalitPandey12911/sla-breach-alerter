@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+terraform/lambda.zip
+data/tickets.csv
