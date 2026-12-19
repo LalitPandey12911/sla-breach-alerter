@@ -7,3 +7,4 @@ __pycache__/
 *.tfvars
 terraform/lambda.zip
 data/tickets.csv
+out.json
